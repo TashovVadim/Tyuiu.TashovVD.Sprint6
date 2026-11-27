@@ -2,5 +2,6 @@
   <Folder Name="/Task0/">
     <Project Path="Tyuiu.TashovVD.Sprint6.Task0.V16.Lib/Tyuiu.TashovVD.Sprint6.Task0.V16.Lib.csproj" Id="875bc9aa-242c-442e-bcbc-c36d62d4cdbc" />
     <Project Path="Tyuiu.TashovVD.Sprint6.Task0.V16.Test/Tyuiu.TashovVD.Sprint6.Task0.V16.Test.csproj" />
+    <Project Path="Tyuiu.TashovVD.Sprint6.Task0.V16/Tyuiu.TashovVD.Sprint6.Task0.V16.csproj" Id="96f8a93d-6fc6-4a48-8348-3d4dec3abc92" />
   </Folder>
 </Solution>
