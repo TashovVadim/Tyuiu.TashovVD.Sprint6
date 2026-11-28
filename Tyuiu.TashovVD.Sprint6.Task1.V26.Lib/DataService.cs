@@ -26,3 +26,4 @@ namespace Tyuiu.TashovVD.Sprint6.Task1.V26.Lib
         }
     }
 }
+// заглушка
