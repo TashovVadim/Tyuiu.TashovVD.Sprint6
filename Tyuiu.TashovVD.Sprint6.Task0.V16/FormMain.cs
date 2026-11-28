@@ -22,5 +22,9 @@ namespace Tyuiu.TashovVD.Sprint6.Task0.V16
             }
         }
 
+        private void textBoxCondition_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }

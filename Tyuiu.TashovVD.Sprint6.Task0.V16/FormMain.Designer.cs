@@ -55,6 +55,7 @@
             textBoxCondition.Size = new Size(422, 243);
             textBoxCondition.TabIndex = 1;
             textBoxCondition.Text = "Дано выражение вычислить его значение при x = 3";
+            textBoxCondition.TextChanged += textBoxCondition_TextChanged;
             // 
             // pictureBox1
             // 
@@ -90,7 +91,7 @@
             Result.TabIndex = 8;
             Result.Text = "Результат";
             // 
-            // Form1
+            // FormMain
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
@@ -101,9 +102,10 @@
             Controls.Add(pictureBox1);
             Controls.Add(textBoxCondition);
             Controls.Add(buttonDone);
-            Name = "Form1";
+            Name = "FormMain";
+            RightToLeftLayout = true;
             StartPosition = FormStartPosition.CenterScreen;
-            Text = "Form1";
+            Text = "Спринт 6 | Таск 0 | Вариант 16 | Ташов.В.Д";
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
             PerformLayout();
