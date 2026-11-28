@@ -10,9 +10,9 @@ namespace Tyuiu.TashovVD.Sprint6.Task1.V26.Lib
             int count = 0;
             for (int x = startValue; x <= stopValue; x++)
             {
-                if ((2*x - 1) == 0)
+                if ((2 * x - 1) == 0)
                 {
-                    res[count] = 0; 
+                    res[count] = 0;
                 }
                 else
                 {
