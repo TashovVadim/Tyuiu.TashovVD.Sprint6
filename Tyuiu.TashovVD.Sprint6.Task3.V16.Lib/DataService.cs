@@ -13,7 +13,14 @@ namespace Tyuiu.TashovVD.Sprint6.Task3.V16.Lib
                 {
                     if (i == 2)
                     {
-                        res[i, j] = 0;
+                        if (Math.Abs(matrix[i, j]) % 2 == 0) 
+                        {
+                            res[i, j] = 0;
+                        }
+                        else
+                        {
+                            res[i, j] = matrix[i, j];
+                        }
                     }
                     else
                     {
