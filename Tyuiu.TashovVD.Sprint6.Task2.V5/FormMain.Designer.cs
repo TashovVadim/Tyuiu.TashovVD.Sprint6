@@ -183,6 +183,7 @@
             ((System.ComponentModel.ISupportInitialize)dataGridViewFunction).EndInit();
             ResumeLayout(false);
             PerformLayout();
+
         }
 
         #endregion

@@ -49,13 +49,16 @@ namespace Tyuiu.TashovVD.Sprint6.Task2.V5
                 MessageBox.Show("Введены неверные данные", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
-        private void buttonDone_MouseEnter(object sender, EventArgs e) {
+        private void buttonDone_MouseEnter(object sender, EventArgs e)
+        {
             buttonDone.BackColor = Color.Red;
         }
-        private void buttonDone_MouseLeave(object sender, EventArgs e) {
+        private void buttonDone_MouseLeave(object sender, EventArgs e)
+        {
             buttonDone.BackColor = Color.Green;
         }
-        private void buttonDone_MouseDown(object sender, EventArgs e) {
+        private void buttonDone_MouseDown(object sender, EventArgs e)
+        {
             buttonDone.BackColor = Color.Blue;
         }
     }
