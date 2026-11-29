@@ -133,9 +133,9 @@
             buttonDone.Text = "Выполнить";
             buttonDone.UseVisualStyleBackColor = false;
             buttonDone.Click += buttonDone_Click;
+            buttonDone.MouseDown += buttonDone_MouseDown;
             buttonDone.MouseEnter += buttonDone_MouseEnter;
             buttonDone.MouseLeave += buttonDone_MouseLeave;
-            buttonDone.MouseDown += buttonDone_MouseDown;
             // 
             // dataGridViewFunction
             // 
@@ -179,7 +179,7 @@
             Controls.Add(textBoxResult);
             Controls.Add(textBoxCondition);
             Name = "FormMain";
-            Text = "Form1";
+            Text = "Спринт 6 | Таск 2 | Вариант 5 | Ташов В.Д";
             ((System.ComponentModel.ISupportInitialize)dataGridViewFunction).EndInit();
             ResumeLayout(false);
             PerformLayout();
