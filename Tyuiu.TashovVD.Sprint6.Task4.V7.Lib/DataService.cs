@@ -8,7 +8,7 @@ namespace Tyuiu.TashovVD.Sprint6.Task4.V7.Lib
         {
             double[] res = new double[Math.Abs(startValue) + Math.Abs(stopValue) + 1];
             int cnt = 0;
-            for (int x = startValue; x < stopValue; x++)
+            for (int x = startValue; x <= stopValue; x++)
             {
                 if (x == -2)
                 {
