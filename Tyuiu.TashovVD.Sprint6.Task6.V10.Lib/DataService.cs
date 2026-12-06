@@ -19,7 +19,7 @@ namespace Tyuiu.TashovVD.Sprint6.Task6.V10.Lib
             {
                 if (word.Contains("w"))
                 {
-                    result += word + ' ' + Environment.NewLine;
+                    result += word + ' ';
                 }
             }
 
