@@ -7,7 +7,8 @@ namespace Tyuiu.TashovVD.Sprint6.Task6.V10.Lib
     {
         public string CollectTextFromFile(string path)
         {
-            string[] words = path.Split(
+            string text = File.ReadAllText(path);
+            string[] words = text.Split(
                  new char[] { ' ', '\n', '\r', '\t' },
                  StringSplitOptions.RemoveEmptyEntries
              );
@@ -16,7 +17,7 @@ namespace Tyuiu.TashovVD.Sprint6.Task6.V10.Lib
 
             foreach (string word in words)
             {
-                if (word.Contains("w", StringComparison.OrdinalIgnoreCase))
+                if (word.Contains("w"))
                 {
                     result += word + Environment.NewLine;
                 }

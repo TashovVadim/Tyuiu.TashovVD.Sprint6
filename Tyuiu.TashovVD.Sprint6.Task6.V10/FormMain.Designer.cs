@@ -29,23 +29,13 @@
         private void InitializeComponent()
         {
             openFileDialogResult = new OpenFileDialog();
-            textBoxIn = new TextBox();
             textBoxOutput = new TextBox();
             buttonProcess = new Button();
-            buttonOpen = new Button();
             SuspendLayout();
             // 
             // openFileDialogResult
             // 
             openFileDialogResult.FileName = "openFileDialogTask";
-            // 
-            // textBoxIn
-            // 
-            textBoxIn.Location = new Point(13, 47);
-            textBoxIn.Multiline = true;
-            textBoxIn.Name = "textBoxIn";
-            textBoxIn.Size = new Size(228, 222);
-            textBoxIn.TabIndex = 0;
             // 
             // textBoxOutput
             // 
@@ -66,25 +56,13 @@
             buttonProcess.UseVisualStyleBackColor = true;
             buttonProcess.Click += buttonProcess_Click;
             // 
-            // buttonOpen
-            // 
-            buttonOpen.Location = new Point(12, 299);
-            buttonOpen.Name = "buttonOpen";
-            buttonOpen.Size = new Size(228, 80);
-            buttonOpen.TabIndex = 3;
-            buttonOpen.Text = "Открыть файл";
-            buttonOpen.UseVisualStyleBackColor = true;
-            buttonOpen.Click += buttonOpen_Click;
-            // 
             // FormMain
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
-            Controls.Add(buttonOpen);
             Controls.Add(buttonProcess);
             Controls.Add(textBoxOutput);
-            Controls.Add(textBoxIn);
             Name = "FormMain";
             Text = "Form1";
             ResumeLayout(false);
@@ -99,9 +77,7 @@
         #endregion
 
         private OpenFileDialog openFileDialogResult;
-        private TextBox textBoxIn;
         private TextBox textBoxOutput;
         private Button buttonProcess;
-        private Button buttonOpen;
     }
 }
