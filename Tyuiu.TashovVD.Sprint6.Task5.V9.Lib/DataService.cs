@@ -19,9 +19,9 @@ namespace Tyuiu.TashovVD.Sprint6.Task5.V9.Lib
             {
                 if (string.IsNullOrWhiteSpace(line)) continue;
 
-                if (double.TryParse(line.Trim(), NumberStyles.Any, culture, out double num))
+                if (Convert.ToDouble(line) == 0)
                 {
-                    numbers.Add(num);
+                    numbers.Add(Convert.ToDouble(line));
                 }
             }
 
